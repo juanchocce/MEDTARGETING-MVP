@@ -1,0 +1,31 @@
+# --- Orquestacion IA, bitacoras internas y blueprints ---
+AGENTS.md
+PLAYBOOK_PROYECTOS.md
+docs/PLAYBOOK_*.md
+docs/APP_BLUEPRINT_ESTRUCTURA.md
+docs/*PHASE*_REPORT.md
+
+# --- Fuentes crudas inmutables, binarios ML y datos intermedios (NUNCA subir a GitHub) ---
+
+data/raw/
+/models/
+*.joblib
+
+# --- Metadatos y cache local de Power BI ---
+**/.pbi/
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# --- Entornos, secretos y cache de Python / pytest ---
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+notebooks/_drafts/
+*.egg-info/
+.DS_Store
+Thumbs.db
